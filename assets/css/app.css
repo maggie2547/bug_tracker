@@ -1,0 +1,6 @@
+/* Basic custom styles for Bug Tracker */
+body { background-color: #f6f8fa; }
+.navbar-brand { font-weight: 600; }
+.card .display-6 { font-weight: 700; }
+
+
